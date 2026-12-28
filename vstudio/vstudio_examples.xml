@@ -9,6 +9,15 @@
 				<version min_version="5.0" link="./vdb/valentina_sakila_using_foreign_key.vdb.zip"/>
 			</versions>
 		</database>
+
+		<database type="valentina" name="valentina_chinook_using_foreign_key">
+			<tooltips>
+				<tooltip language="en" value="Chinook digital music store with foreign key links in Valentina DB"/>
+			</tooltips>
+			<versions>
+				<version min_version="5.0" link="./vdb/valentina_chinook_using_foreign_key.vdb.zip"/>
+			</versions>
+		</database>
 		<database type="valentina" name="valentina_sakila_using_binarylink">
 			<tooltips>
 				<tooltip language="en" value="Sakila database ported to Valentina DB model, uses Binary Links between tables"/>
@@ -34,6 +43,15 @@
 				<version min_version="5.0" link="./sqlite/sqlite_sakila.sqlite.zip"/>
 			</versions>
 		</database>
+
+		<database type="sqlite" name="sqlite_chinook">
+			<tooltips>
+				<tooltip language="en" value="Chinook digital music store in SQLite"/>
+			</tooltips>
+			<versions>
+				<version min_version="5.0" link="./sqlite/sqlite_chinook.sqlite.zip"/>
+			</versions>
+		</database>
 		
 		<database type="duckdb" name="duckdb_sakila">
 			<tooltips>
@@ -44,12 +62,30 @@
 			</versions>
 		</database>
 
+		<database type="duckdb" name="duckdb_chinook">
+			<tooltips>
+				<tooltip language="en" value="Chinook digital music store in DuckDB"/>
+			</tooltips>
+			<versions>
+				<version min_version="14.5" link="./duckdb/duckdb_chinook.duckdb.zip"/>
+			</versions>
+		</database>
+
 		<database type="parquet" name="parquet_sakila">
 			<tooltips>
 				<tooltip language="en" value="Sakila database exported as a folder of Apache Parquet files"/>
 			</tooltips>
 			<versions>
 				<version min_version="17.5" link="./parquet/parquet_sakila.parquet.zip"/>
+			</versions>
+		</database>
+
+		<database type="parquet" name="parquet_chinook">
+			<tooltips>
+				<tooltip language="en" value="Chinook digital music store with one Apache Parquet file per table"/>
+			</tooltips>
+			<versions>
+				<version min_version="17.5" link="./parquet/parquet_chinook.parquet.zip"/>
 			</versions>
 		</database>
 
