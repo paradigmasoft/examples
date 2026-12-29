@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <examples>
 	<databases>
+		<database type="valentina" name="valentina_northwind">
+			<tooltips>
+				<tooltip language="en" value="Northwind sales from 2020 to 2026 with product and employee images in Valentina DB"/>
+			</tooltips>
+			<versions>
+				<version min_version="18.4" link="./vdb/valentina_northwind.vdb.zip"/>
+			</versions>
+		</database>
+
 		<database type="valentina" name="valentina_sakila_using_foreign_key">
 			<tooltips>
 				<tooltip language="en" value="Sakila database ported to Valentina DB model, uses Foreign Key links between tables, like other relational databases"/>
@@ -26,6 +35,15 @@
 			</versions>
 		</database>
 
+		<database type="sqlite" name="sqlite_northwind">
+			<tooltips>
+				<tooltip language="en" value="Northwind sales from 2020 to 2026 with product and employee images in SQLite"/>
+			</tooltips>
+			<versions>
+				<version min_version="5.0" link="./sqlite/sqlite_northwind.sqlite.zip"/>
+			</versions>
+		</database>
+
 		<database type="sqlite" name="sqlite_sakila">
 			<tooltips>
 				<tooltip language="en" value="Sakila database ported to SQLite DB model"/>
@@ -35,12 +53,30 @@
 			</versions>
 		</database>
 		
+		<database type="duckdb" name="duckdb_northwind">
+			<tooltips>
+				<tooltip language="en" value="Northwind sales from 2020 to 2026 with product and employee images in DuckDB"/>
+			</tooltips>
+			<versions>
+				<version min_version="18.4" link="./duckdb/duckdb_northwind.duckdb.zip"/>
+			</versions>
+		</database>
+
 		<database type="duckdb" name="duckdb_sakila">
 			<tooltips>
 				<tooltip language="en" value="Sakila database ported to DuckDB model"/>
 			</tooltips>	
 			<versions>
 				<version min_version="14.5" link="./duckdb/duckdb_sakila.duckdb.zip"/>
+			</versions>
+		</database>
+
+		<database type="parquet" name="parquet_northwind">
+			<tooltips>
+				<tooltip language="en" value="Northwind sales from 2020 to 2026 with product and employee images in Apache Parquet"/>
+			</tooltips>
+			<versions>
+				<version min_version="17.5" link="./parquet/parquet_northwind.parquet.zip"/>
 			</versions>
 		</database>
 
