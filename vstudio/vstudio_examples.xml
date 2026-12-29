@@ -118,6 +118,15 @@
 
 	</databases>
 	<projects>
+		<project name="northwind_traders" datasource="valentina_northwind" datasource_type="valentina">
+			<tooltips>
+				<tooltip language="en" value="Northwind Traders includes 29 reports for sales, invoicing, inventory and shipping, with charts, product photos and printable labels."/>
+			</tooltips>
+			<versions>
+				<version min_version="18.4" link="./vsp/northwind_traders.vsp.zip"/>
+			</versions>
+		</project>
+
 		<project name="valentina_sakila_reports" datasource="valentina_sakila_using_foreign_key" datasource_type="valentina">
 			<tooltips>
 				<tooltip language="en" value="Valentina Reports created on the basis of Sakila database ported to Valentina DB model"/>
