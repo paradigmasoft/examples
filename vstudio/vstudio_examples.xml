@@ -118,6 +118,15 @@
 
 	</databases>
 	<projects>
+		<project name="chinook_music" datasource="valentina_chinook_using_foreign_key" datasource_type="valentina">
+			<tooltips>
+				<tooltip language="en" value="Chinook Music includes 16 reports featuring album artwork, playlist booklets, sales charts, invoices, concert tickets and gift cards."/>
+			</tooltips>
+			<versions>
+				<version min_version="18.4" link="./vsp/chinook_music.vsp.zip"/>
+			</versions>
+		</project>
+
 		<project name="valentina_sakila_reports" datasource="valentina_sakila_using_foreign_key" datasource_type="valentina">
 			<tooltips>
 				<tooltip language="en" value="Valentina Reports created on the basis of Sakila database ported to Valentina DB model"/>
